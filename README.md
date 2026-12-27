@@ -1,7 +1,14 @@
 # AirSketch: Draw Without Touch
-A touch-free drawing app in Python that uses hand gestures.
-DTI mini project by a team of 10.
+Draw on screen using hand gestures and a webcam.
 
-## How to run
-1. Install Python and the required libraries.
-2. Run: python your_file_name.py
+## Gestures
+- Index finger up: draw
+- Index and middle fingers up: move or pick a colour
+- All four fingers up: clear the canvas
+- Press s to save, q to quit
+
+## Run (Python 3.9 to 3.12)
+```
+pip install mediapipe==0.10.21 opencv-contrib-python==4.10.0.84
+python airsketch.py
+```
